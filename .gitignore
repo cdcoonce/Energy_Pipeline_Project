@@ -40,6 +40,8 @@ logs/
 # --- Environment ---
 .env
 .env.*
+*.env
+!*.env.example
 
 # --- Jupyter / notebooks ---
 .ipynb_checkpoints/
